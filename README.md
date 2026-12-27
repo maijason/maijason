@@ -10,6 +10,7 @@ Previously interned as a software engineer at **Amazon**, **State Street**, **Fi
 
 | Project | What it is | Stack |
 |---|---|---|
+| [JobTrail](https://github.com/maijason/jobtrail) | Job tracker that shows which requirements you meet, with quotes from your resume as proof | Next.js, TypeScript, Postgres, Gemini |
 | [Markov Melody Generator](https://github.com/lyannne/CS4100-Final-Project-Melody-Generator) | Second-order Markov model trained on 108K+ MIDI files to generate genre- and mood-conditioned melodies | Python, NumPy, music21 |
 | [Clinical Note Predictor](https://github.com/ACoullard/clinical-note-predictor) | Symptom extraction and diagnosis prediction from MIMIC-IV clinical notes | Python, Jupyter |
 | [HuskyFlow](https://github.com/maijason/NuStack) | Full-stack Stack Overflow-style Q&A app with auth, voting, and reputation | TypeScript, React, Express, MongoDB |
